@@ -4,6 +4,7 @@ class dhanusiyasri_valid_palindrome{
         Scanner sc = new Scanner(System.in);
         String str = sc.nextLine();
         sc.close();
+        //implementation
         str = str.replaceAll("[^a-zA-Z0-9]", "").toLowerCase();
         String rev=new StringBuilder(str).reverse().toString();
         if(str.equals(rev)){
